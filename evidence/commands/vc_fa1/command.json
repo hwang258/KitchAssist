@@ -1,0 +1,5 @@
+{
+  "text": "请打开水龙头再关上",
+  "task": "faucet",
+  "action": "cycle"
+}

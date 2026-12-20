@@ -1,0 +1,138 @@
+{
+  "9-dual-15": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "9-head-15": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "9-dual-30": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "9-head-30": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "4-head-0": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "9-head-0": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "9-dual-0": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "4-dual-0": [
+    "src/vlai_l1/experiment.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/vision.py",
+    "src/vlai_l1/convert.py",
+    "src/vlai_l1/layout.py"
+  ],
+  "vc_fr1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_fa1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_fropen1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_frclose1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_faopen1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_faclose1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_frshift1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_fashift1": [
+    "src/vlai_l1/vc_archive/command_v1.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_faopen2": [
+    "src/vlai_l1/command.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ],
+  "vc_faclose2": [
+    "src/vlai_l1/command.py",
+    "src/vlai_l1/intent.py",
+    "src/vlai_l1/handle_rgbd.py",
+    "src/vlai_l1/inspect_rgbd.py",
+    "src/vlai_l1/rig.py",
+    "src/vlai_l1/fixture_video.py"
+  ]
+}

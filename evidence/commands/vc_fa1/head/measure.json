@@ -1,0 +1,22 @@
+{
+  "xyz": [
+    3.2002731657725314,
+    -2.4279561963460865,
+    1.1139193194644237
+  ],
+  "pix": [
+    639,
+    366
+  ],
+  "time": 0.0,
+  "camera": "fyp_femto_bolt_rgb",
+  "negative_controls": {
+    "blank": "No visible handle pixels",
+    "no_depth": "No visible handle pixels"
+  },
+  "inliers": 341,
+  "rgb_sha256": "37ba8076e46af7d39e576dc8575bc8111ad4eac255cda608ff6fcb05d0f233a5",
+  "depth_sha256": "414326366523ad97253d7f880f5ece2b01b8f2065dd9e33a6e6e16479ef90bd6",
+  "width_m": 0.03270299837734836,
+  "visible_depth_m": 0.01892158206754635
+}

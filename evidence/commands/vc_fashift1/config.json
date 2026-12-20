@@ -1,0 +1,32 @@
+{
+  "task": {
+    "text": "先打开水龙头再关上",
+    "task": "faucet",
+    "action": "cycle"
+  },
+  "base_scene_sha256": "9c6faad9252d5d6a97fb8a075d55a7a0f52eea3529760acd07a313da31ee36b8",
+  "shift_mm": -8.0,
+  "initial_angle": 0.0,
+  "mujoco": "3.2.6",
+  "seed": 42,
+  "layout": 6,
+  "style": 9,
+  "station": "fixed",
+  "survey": [
+    0.99632,
+    2.08396,
+    -1.0665,
+    1.27434,
+    1.02903,
+    0.19739,
+    -0.78156
+  ],
+  "source": {
+    "command.py": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef",
+    "intent.py": "87b1d6b817c3144d697d478b230d7876f70507df42921633e349947074dafb1b",
+    "handle_rgbd.py": "b1f3160b9cb9f15afee868e0b0e0d0580385cf9363ec96bcabd33edbab9c0de2",
+    "inspect_rgbd.py": "f67514f967f5711ecf4391fbe2fd57df4363bfad0b1d4b1206e8bc19e286d714",
+    "rig.py": "240c00c39baf79fb5c00fad270f44eb08ce9a4385422d13b6c1e46e1c33df67e",
+    "fixture_video.py": "b736d846133a3f7b68a14549eb49ea1f422e7e2ea0bb50c65960aedddaf6a007"
+  }
+}

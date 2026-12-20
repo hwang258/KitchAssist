@@ -1,0 +1,5 @@
+# Preserve bytes of source, recorded traces and the checksummed handoff.
+* -text
+*.mp4 binary
+*.jpg binary
+*.png binary

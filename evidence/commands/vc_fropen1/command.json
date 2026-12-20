@@ -1,0 +1,5 @@
+{
+  "text": "帮我打开冰箱门",
+  "task": "fridge",
+  "action": "open"
+}

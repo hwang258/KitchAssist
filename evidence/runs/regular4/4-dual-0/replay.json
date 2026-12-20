@@ -1,0 +1,9 @@
+{
+  "frames": 633,
+  "max_trace_deviation_m": 0.0,
+  "max_tcp_deviation_m": 0.0,
+  "mode": "dual",
+  "fps": 20,
+  "stills_only": false,
+  "source": "VLAI L1 recorded qpos re-render, external views and mounted virtual cameras"
+}

@@ -1,0 +1,2 @@
+1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3  ../weights/perception/grounding-dino-tiny/model.safetensors
+6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f  ../src-sim/mobile-sam/weights/mobile_sam.pt

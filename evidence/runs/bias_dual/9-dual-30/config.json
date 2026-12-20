@@ -1,0 +1,21 @@
+{
+  "robot": "VLAI L1 XArm V10",
+  "vlai_rev": "658f183eb41a2492984c59e35fa67ccc63bd91f7",
+  "urdf_sha256": "f236b80f0facf45095d1cc2f0ae543e5983ace4d225411c64ef81ae8e821f0da",
+  "lift_m": 0.4,
+  "mode": "dual",
+  "style": 9,
+  "layout": 6,
+  "scene_seed": 42,
+  "head_x_bias_mm": 30.0,
+  "scene": "u_kitchen/cpu_snapshot",
+  "mujoco": "3.2.6",
+  "input_scene_sha256": "eb886e938ec2551505ba0788a149865bd85cf071f72b2849ae138962721c0696",
+  "source": {
+    "experiment.py": "d2b2d84defc533ec5fa895884cceb87e58a5f5855ddabdfa8b053293c15272ac",
+    "rig.py": "240c00c39baf79fb5c00fad270f44eb08ce9a4385422d13b6c1e46e1c33df67e",
+    "vision.py": "4ef2c160f3f26946e45725becd19bde5e2d016f2e1abd12c722725ff6083bf09",
+    "convert.py": "9c989fa37ef7a187567fda97efac10b8aacefd7ab0421ed2f4f43fbe63ef71ee",
+    "layout.py": "6299eb56afdf913dda488abd3258d1da7ff094a2c88cc7cffaac86f3d62c4590"
+  }
+}

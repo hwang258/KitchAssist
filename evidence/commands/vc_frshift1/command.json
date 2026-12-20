@@ -1,0 +1,5 @@
+{
+  "text": "请先打开冰箱再关上",
+  "task": "fridge",
+  "action": "cycle"
+}

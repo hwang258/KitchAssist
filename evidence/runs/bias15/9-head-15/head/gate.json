@@ -1,0 +1,30 @@
+{
+  "camera": "fyp_femto_bolt_rgb",
+  "snapshot_qpos_sha256": "6584cce691a22144c774c52b209f87f0784a576d7e806e8378110be8f1f34374",
+  "scene_xml_sha256": "c4ce50f4fd8e48912412da7d446e7fcae260c64e34cdc252ace9c38e625ad835",
+  "depth_sha256": "22f47570d4c75c058205e5a2d2a0b0de1ab5a130578467f11a8d499d797ad61a",
+  "rgb_sha256": "968afc18baca0eae982760c554d91eaf37783b6e1a1654251f18e51e5d27af77",
+  "time": 0.0,
+  "allowed": true,
+  "blank": false,
+  "prompt": "cup.",
+  "score": 0.8886704444885254,
+  "threshold": 0.5,
+  "bbox": [
+    629.5702514648438,
+    295.84765625,
+    734.8858032226562,
+    427.3160705566406
+  ],
+  "sam_score": 0.9983218908309937,
+  "mask_points": 10732,
+  "xyz": [
+    2.712861244180363,
+    -2.079349459462593,
+    1.005096106504274
+  ],
+  "rim_radius": 0.04080696388954264,
+  "rim_inliers": 938,
+  "rim_points": 938,
+  "depth_median_m": 0.6509274840354919
+}

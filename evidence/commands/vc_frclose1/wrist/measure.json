@@ -1,0 +1,22 @@
+{
+  "xyz": [
+    5.242692927562018,
+    -2.935896014208439,
+    0.9918367264305846
+  ],
+  "pix": [
+    645,
+    494
+  ],
+  "time": 1.949999999999896,
+  "camera": "fyp_d405_wrist",
+  "negative_controls": {
+    "blank": "No visible handle pixels",
+    "no_depth": "No visible handle pixels"
+  },
+  "inliers": 50309,
+  "rgb_sha256": "715d8c5084aca43b8674cd5d1d59bf6d4b57ba74dc2597d94eb09c3066eb2c61",
+  "depth_sha256": "3b60de2547325ded7c7d772b4c0545c966b7d47595bb5cac4f1d45f1e0f03d26",
+  "width_m": 0.021883539506131422,
+  "visible_length_m": 0.22547382975950803
+}

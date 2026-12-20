@@ -1,0 +1,304 @@
+{
+  "trials": {
+    "vc_fr1": {
+      "id": "vc_fr1",
+      "command": {
+        "text": "请把冰箱门打开再关上",
+        "task": "fridge",
+        "action": "cycle"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        314,
+        311
+      ],
+      "open_min_rad": 0.7599570177192683,
+      "closed_abs_max_rad": 0.00023254274496656413,
+      "head_error_mm": 0.950689504228246,
+      "wrist_error_mm": 0.8331307242677716,
+      "target": [
+        5.465928663684268,
+        -3.0970083331207627,
+        0.99291678037381
+      ],
+      "j1_j6_peak_rad_s": 0.1702283424466475,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_fa1": {
+      "id": "vc_fa1",
+      "command": {
+        "text": "请打开水龙头再关上",
+        "task": "faucet",
+        "action": "cycle"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        2600,
+        3000
+      ],
+      "open_min_rad": 0.5143857524462951,
+      "closed_abs_max_rad": 0.00860687337637005,
+      "head_error_mm": 0.25663574595884886,
+      "wrist_error_mm": 0.19267485877110713,
+      "target": [
+        3.200210170582529,
+        -2.4279655112573577,
+        1.1139585179692695
+      ],
+      "j1_j6_peak_rad_s": 0.16575013015061077,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_fropen1": {
+      "id": "vc_fropen1",
+      "command": {
+        "text": "帮我打开冰箱门",
+        "task": "fridge",
+        "action": "open"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        314,
+        0
+      ],
+      "open_min_rad": 0.7599568518533403,
+      "closed_abs_max_rad": null,
+      "head_error_mm": 0.950689504228246,
+      "wrist_error_mm": 0.8331307242677716,
+      "target": [
+        5.465928663684268,
+        -3.0970083331207627,
+        0.99291678037381
+      ],
+      "j1_j6_peak_rad_s": 0.16919596566275397,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_frclose1": {
+      "id": "vc_frclose1",
+      "command": {
+        "text": "关闭冰箱门",
+        "task": "fridge",
+        "action": "close"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        0,
+        315
+      ],
+      "open_min_rad": null,
+      "closed_abs_max_rad": 0.000308853772669276,
+      "head_error_mm": 0.5024016427284472,
+      "wrist_error_mm": 0.257413142768356,
+      "target": [
+        5.242692927562018,
+        -2.935896014208439,
+        0.9918367264305846
+      ],
+      "j1_j6_peak_rad_s": 0.17046499670339088,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_faopen1": {
+      "id": "vc_faopen1",
+      "command": {
+        "text": "打开水龙头",
+        "task": "faucet",
+        "action": "open"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        2600,
+        0
+      ],
+      "open_min_rad": 0.5127283447183154,
+      "closed_abs_max_rad": null,
+      "head_error_mm": 0.25663574595884886,
+      "wrist_error_mm": 0.19267485877110713,
+      "target": [
+        3.200210170582529,
+        -2.4279655112573577,
+        1.1139585179692695
+      ],
+      "j1_j6_peak_rad_s": 0.20154274248847956,
+      "task_pass": true,
+      "speed_pass": false,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_faclose1": {
+      "id": "vc_faclose1",
+      "command": {
+        "text": "关闭水龙头",
+        "task": "faucet",
+        "action": "close"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        0,
+        3000
+      ],
+      "open_min_rad": null,
+      "closed_abs_max_rad": 0.004772555206094949,
+      "head_error_mm": 0.6124004612076878,
+      "wrist_error_mm": 0.2995565015580975,
+      "target": [
+        3.2002779981530924,
+        -2.491624445370886,
+        1.15169132240588
+      ],
+      "j1_j6_peak_rad_s": 0.2008197820246756,
+      "task_pass": true,
+      "speed_pass": false,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_frshift1": {
+      "id": "vc_frshift1",
+      "command": {
+        "text": "请先打开冰箱再关上",
+        "task": "fridge",
+        "action": "cycle"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        292,
+        292
+      ],
+      "open_min_rad": 0.7599568114161583,
+      "closed_abs_max_rad": 0.00017278219899682798,
+      "head_error_mm": 0.6612035140449353,
+      "wrist_error_mm": 0.4742608935972154,
+      "target": [
+        5.4659283754685,
+        -3.0890077313792768,
+        0.9916159050156287
+      ],
+      "j1_j6_peak_rad_s": 0.1695782667074015,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_fashift1": {
+      "id": "vc_fashift1",
+      "command": {
+        "text": "先打开水龙头再关上",
+        "task": "faucet",
+        "action": "cycle"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        2600,
+        3000
+      ],
+      "open_min_rad": 0.5147809709106234,
+      "closed_abs_max_rad": 0.008544379708122527,
+      "head_error_mm": 0.43943663210581607,
+      "wrist_error_mm": 0.2688172867388479,
+      "target": [
+        3.192289549969468,
+        -2.4279662782203886,
+        1.1139566691365546
+      ],
+      "j1_j6_peak_rad_s": 0.16974281344025643,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "83eabab35a6de0c7a4154dc166af4a993d3a85be51e6a555a8508781ed46afef"
+    },
+    "vc_faopen2": {
+      "id": "vc_faopen2",
+      "command": {
+        "text": "打开水龙头",
+        "task": "faucet",
+        "action": "open"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        2600,
+        0
+      ],
+      "open_min_rad": 0.5122488162085641,
+      "closed_abs_max_rad": null,
+      "head_error_mm": 0.25663574595884886,
+      "wrist_error_mm": 0.19267485877110713,
+      "target": [
+        3.200210170582529,
+        -2.4279655112573577,
+        1.1139585179692695
+      ],
+      "j1_j6_peak_rad_s": 0.16575013015061077,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "d6f11194ccf6a2d05eee6c10e2747fbc22539f3ddf781b4e53d72acfc11c34f4"
+    },
+    "vc_faclose2": {
+      "id": "vc_faclose2",
+      "command": {
+        "text": "关闭水龙头",
+        "task": "faucet",
+        "action": "close"
+      },
+      "vision_reproduced": true,
+      "rejections": 4,
+      "contacts": [
+        0,
+        3000
+      ],
+      "open_min_rad": null,
+      "closed_abs_max_rad": 0.0047316299968085795,
+      "head_error_mm": 0.6124004612076878,
+      "wrist_error_mm": 0.2995565015580975,
+      "target": [
+        3.2002779981530924,
+        -2.491624445370886,
+        1.15169132240588
+      ],
+      "j1_j6_peak_rad_s": 0.16994601014207097,
+      "task_pass": true,
+      "speed_pass": true,
+      "sha_command": "d6f11194ccf6a2d05eee6c10e2747fbc22539f3ddf781b4e53d72acfc11c34f4"
+    }
+  },
+  "translations": {
+    "vc_frshift1": {
+      "applied_mm": [
+        0,
+        8,
+        0
+      ],
+      "estimated_mm": [
+        -0.00028821576858462095,
+        8.00060174148598,
+        -1.3008753581813526
+      ],
+      "residual_mm": 1.3008755292819554,
+      "within_1mm_3d": false
+    },
+    "vc_fashift1": {
+      "applied_mm": [
+        -8,
+        0,
+        0
+      ],
+      "estimated_mm": [
+        -7.920620613061313,
+        -0.0007669630308626552,
+        -0.0018488327149235317
+      ],
+      "residual_mm": 0.0794046187917317,
+      "within_1mm_3d": true
+    }
+  }
+}

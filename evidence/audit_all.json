@@ -1,0 +1,320 @@
+[
+  {
+    "consistent": true,
+    "mode": "dual",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10103403444706816,
+    "min_hold_finger_normal_N": [
+      1.5218826290346652,
+      1.7329150347627806
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.0453913673890156e-08,
+    "grasp_correction_mm": 15.009156487554364,
+    "case": "9-dual-15",
+    "style": 9,
+    "bias_mm": 15.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 0.9810451793596838,
+    "final_xy_mm": 11.101543396596492,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": 7149,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936861021322e-10,
+    "max_right_j1_j6_rad_s": 0.16580361527944668,
+    "path": "runs/bias15/9-dual-15",
+    "paired": true
+  },
+  {
+    "consistent": true,
+    "mode": "head",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.09499460316338082,
+    "min_hold_finger_normal_N": [
+      1.5357794477013218,
+      1.7527039583476776
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.045391378491246e-08,
+    "grasp_correction_mm": null,
+    "case": "9-head-15",
+    "style": 9,
+    "bias_mm": 15.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 11.01239761072845,
+    "final_xy_mm": 33.40312481731484,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": null,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936861021322e-10,
+    "max_right_j1_j6_rad_s": 0.16580361527944668,
+    "path": "runs/bias15/9-head-15"
+  },
+  {
+    "consistent": true,
+    "mode": "dual",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10103386319121288,
+    "min_hold_finger_normal_N": [
+      1.5222194897625885,
+      1.7330861487177773
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.045391378491246e-08,
+    "grasp_correction_mm": 29.936582392649786,
+    "case": "9-dual-30",
+    "style": 9,
+    "bias_mm": 30.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 0.9903314750382504,
+    "final_xy_mm": 11.160033195319956,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": 4927,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936860173858e-10,
+    "max_right_j1_j6_rad_s": 0.17174072986446226,
+    "path": "runs/bias_dual/9-dual-30",
+    "paired": true
+  },
+  {
+    "consistent": true,
+    "mode": "head",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.08206405933392125,
+    "min_hold_finger_normal_N": [
+      1.4084769203141319,
+      1.4368860693066976
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.045391378491246e-08,
+    "grasp_correction_mm": null,
+    "case": "9-head-30",
+    "style": 9,
+    "bias_mm": 30.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 21.686844065426044,
+    "final_xy_mm": 73.30896348955984,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": null,
+    "arm_velocity_exceeds": [
+      "l1_right_joint5"
+    ],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936860173858e-10,
+    "max_right_j1_j6_rad_s": 0.2152034780581032,
+    "path": "runs/bias_head/9-head-30"
+  },
+  {
+    "consistent": true,
+    "mode": "head",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10107797611588254,
+    "min_hold_finger_normal_N": [
+      1.5165002689037568,
+      1.7422108595117336
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.0456133675850197e-08,
+    "grasp_correction_mm": null,
+    "case": "4-head-0",
+    "style": 4,
+    "bias_mm": 0.0,
+    "blank_rejected": true,
+    "head_score": 0.8543069362640381,
+    "peak_close_xy_mm": 1.4474608608630744,
+    "final_xy_mm": 10.490020845927052,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 804,
+    "wrist_inliers": null,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.52993686074428e-10,
+    "max_right_j1_j6_rad_s": 0.19045130827326096,
+    "path": "runs/head4/4-head-0"
+  },
+  {
+    "consistent": true,
+    "mode": "head",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10095784468651625,
+    "min_hold_finger_normal_N": [
+      1.5184030697260917,
+      1.7376146548227545
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.045391389593476e-08,
+    "grasp_correction_mm": null,
+    "case": "9-head-0",
+    "style": 9,
+    "bias_mm": 0.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 1.040917138913713,
+    "final_xy_mm": 11.239072332607824,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": null,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936862066392e-10,
+    "max_right_j1_j6_rad_s": 0.16028293275606043,
+    "path": "runs/head9/9-head-0"
+  },
+  {
+    "consistent": true,
+    "mode": "dual",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10104754908656055,
+    "min_hold_finger_normal_N": [
+      1.522098785103687,
+      1.7332331217173476
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.045391378491246e-08,
+    "grasp_correction_mm": 1.2624474319188552,
+    "case": "9-dual-0",
+    "style": 9,
+    "bias_mm": 0.0,
+    "blank_rejected": true,
+    "head_score": 0.8886704444885254,
+    "peak_close_xy_mm": 0.7278210629794886,
+    "final_xy_mm": 11.011240324363598,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 938,
+    "wrist_inliers": 7939,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.529936862066392e-10,
+    "max_right_j1_j6_rad_s": 0.16028293275606043,
+    "path": "runs/pilot01/9-dual-0",
+    "paired": true
+  },
+  {
+    "consistent": true,
+    "mode": "dual",
+    "success": true,
+    "checks": {
+      "height": true,
+      "contact": true,
+      "fixed_base": true,
+      "released_at_start_height": true,
+      "island_support": true
+    },
+    "frames": 633,
+    "hold_frames": 20,
+    "min_hold_lift_m": 0.10101801022064005,
+    "min_hold_finger_normal_N": [
+      1.5224224716595864,
+      1.7446213792964005
+    ],
+    "max_base_delta_m": 0.0,
+    "final_lift_m": 2.0456133675850197e-08,
+    "grasp_correction_mm": 1.2718056910747582,
+    "case": "4-dual-0",
+    "style": 4,
+    "bias_mm": 0.0,
+    "blank_rejected": true,
+    "head_score": 0.8543069362640381,
+    "peak_close_xy_mm": 0.7553900367201644,
+    "final_xy_mm": 10.63222587581681,
+    "support": [
+      "island_island_group_top_right_0"
+    ],
+    "head_inliers": 804,
+    "wrist_inliers": 6543,
+    "arm_velocity_exceeds": [],
+    "other_contacts": [],
+    "left_drift_rad": 9.52993686074428e-10,
+    "max_right_j1_j6_rad_s": 0.19952033323379392,
+    "path": "runs/regular4/4-dual-0",
+    "paired": true
+  }
+]

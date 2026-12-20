@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KitchAssist · L1 experiment review</title>
+<style>
+*{box-sizing:border-box}html{background:#f7f8f5;color:#142e35;scroll-behavior:smooth}
+body{margin:0;font:16px/1.52 "Segoe UI",Arial,sans-serif}a{color:#00685e;text-underline-offset:4px}
+header,footer,.wrap{width:min(1150px,91%);margin:auto}header,footer,.split,nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{padding:22px 0;border-bottom:1px solid #cdd8d4}header b{font-size:21px;letter-spacing:-.6px}
+header a,nav a,button{font-size:14px;font-weight:600}header a{text-decoration:none}
+header b span{color:#00786c}.eyebrow{font:700 12px/1.5 Consolas,monospace;letter-spacing:1.3px;color:#00685e;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-1.3px}
+h1{font-size:clamp(37px,4.2vw,60px);margin:11px 0 15px}h2{font-size:clamp(27px,3vw,38px);margin:8px 0 14px}
+h3{font-size:22px;letter-spacing:-.55px}p{color:#445c60;max-width:76ch}p+p{margin-top:12px}
+section{padding:40px 0;border-bottom:1px solid #cdd8d4}.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;align-items:center;padding:32px 0}
+.hero img{width:100%;display:block;border-radius:5px}.hero p{font-size:17px;max-width:57ch}
+.demo,.study{display:grid;grid-template-columns:1.8fr 1fr;gap:34px;align-items:center}
+video{background:#102630;width:100%;display:block;aspect-ratio:16/9;border-radius:6px}
+.options{display:grid;gap:0}.options button{display:block;border:0;border-top:1px solid #c8d7d1;border-left:4px solid transparent;padding:15px 16px 16px 19px;text-align:left;color:#1d3339;background:transparent;font:inherit;cursor:pointer}
+.options button[aria-pressed=true]{background:#e1f1e9;border-left-color:#037668}
+.options button:hover,.filters button:hover{background:#e6ede8}
+button strong{font-size:17px}button small{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:#455b60}
+button time{float:right;color:#38565a;font:14px/26px Consolas,monospace}
+.cliplinks{display:flex;gap:18px;margin:15px 0 0;font-size:14px;flex-wrap:wrap}
+.study{grid-template-columns:1.3fr 1fr;gap:45px}.study svg{width:100%;font:14px 'Segoe UI',sans-serif;display:block}
+.legend{display:flex;gap:23px;font-size:14px;font-weight:600}.chart{background:white;border:1px solid #dce4df;padding:18px;border-radius:6px}
+.copper{color:#ac421e}.teal{color:#006b63}.study p{margin-bottom:15px}
+.photo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+figure{margin:0}figure img{width:100%;display:block;border-radius:5px}figcaption{font-size:14px;color:#496166;padding:9px 0}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:left}
+th{background:#16333b;color:white;font-weight:500}th,td{padding:11px 12px}td{border-bottom:1px solid #d9e1dd;background:white}
+td:first-child{font:600 14px Consolas,monospace}.over{color:#a43616;font-weight:700;background:#fff1e6}
+.filters{display:flex;flex-wrap:wrap;margin:20px 0 12px;gap:6px}
+.filters button{color:#19363d;background:transparent;border:1px solid #b8ccc6;padding:7px 12px;cursor:pointer;border-radius:4px}
+.filters button[aria-pressed=true]{background:#0a625b;color:white}
+code,pre{font-family:Consolas,monospace}pre{margin:0;padding:19px;background:#14333b;color:#e4f9f1;font-size:14px;border-radius:5px;overflow:auto}
+footer{font-size:14px;padding:25px 0 36px;flex-wrap:wrap}footer nav{flex-wrap:wrap;gap:14px}
+@media(max-width:880px){.hero,.demo,.study{grid-template-columns:1fr;gap:20px}.hero img{display:none}header{flex-wrap:wrap;gap:10px}nav{gap:13px}section{padding:28px 0}.split{align-items:flex-start;flex-direction:column;gap:10px}.photo{grid-template-columns:1fr}.chart{padding:9px}.legend{font-size:12px;gap:13px}button strong{font-size:16px}pre{max-width:100%}}
+</style></head>
+<body><header><b>Kitch<span>Assist</span></b><nav><a href="#clips">Demos</a><a href="#results">18 trials</a><a href="#review">Verification</a></nav></header>
+<main class="wrap"><section class="hero"><div><div class="eyebrow">Group 3 &nbsp; / &nbsp; Hanting Wang &nbsp; / &nbsp; Milestone</div>
+<h1>Three kitchen tasks with the VLAI L1</h1>
+<p>The robot uses its right arm to lift a cup, open a refrigerator door and move a faucet lever. Its base stays fixed at the chosen station for each trial in RoboCasa.</p></div><img src="media/kitchen.png" alt="Overhead view of the L1 and the island inside the U-shaped kitchen"></section>
+<section id="clips"><div class="eyebrow">01 &nbsp; Recorded demonstrations</div><h2>From a camera view to contact</h2>
+<div class="demo"><div><video id="player" aria-label="Cup lift and return" controls playsinline preload="metadata" poster="media/cup_poster.jpg" src="media/L1_Cup.mp4"></video>
+<div class="cliplinks"><a id="direct" href="media/L1_Cup.mp4">Open MP4</a><a id="outcome" href="evidence/runs/pilot01/9-dual-0/result.json">Cup result</a><a id="method" href="src/vlai_l1/experiment.py">Controller source</a></div></div>
+<div class="options">
+<button aria-pressed="true" data-i="0"><time>0:12</time><strong>Lift and return</strong><small>Grounding DINO and MobileSAM locate a cup. A wrist view refines the pinch point on its rim.</small></button>
+<button aria-pressed="false" data-i="1"><time>0:36</time><strong>Door and faucet</strong><small>Color and depth locate each handle. The right hand follows the arc of the passive joint.</small></button>
+<button aria-pressed="false" data-i="2"><time>0:23</time><strong>Camera bias of +30 mm</strong><small>The head-only run exceeds the speed limit. Both grasps lift the cup, but the final positions differ.</small></button>
+</div></div></section>
+<section class="study"><div class="chart"><div class="legend"><span class="copper">● Head only</span><span class="teal">● Head + wrist</span><span>XY offset (mm)</span></div><svg viewBox="0 0 620 260" role="img" aria-label="Cup displacement during the plus 15 millimetre comparison, in millimetres"><path d="M44 218.0 h546" stroke="#d5deda"/><text x="31" y="222.0" text-anchor="end">0</text><path d="M44 171.0 h546" stroke="#d5deda"/><text x="31" y="175.0" text-anchor="end">10</text><path d="M44 124.0 h546" stroke="#d5deda"/><text x="31" y="128.0" text-anchor="end">20</text><path d="M44 77.0 h546" stroke="#d5deda"/><text x="31" y="81.0" text-anchor="end">30</text><path d="M44 30.0 h546" stroke="#d5deda"/><text x="31" y="34.0" text-anchor="end">40</text><text x="74" y="246" text-anchor="middle">Close</text><text x="170" y="246" text-anchor="middle">Lift</text><text x="266" y="246" text-anchor="middle">Hold</text><text x="362" y="246" text-anchor="middle">Lower</text><text x="458" y="246" text-anchor="middle">Release</text><text x="554" y="246" text-anchor="middle">Retreat</text><polyline points="74,166.2417312295763 170,108.93439145313931 266,106.92670317066506 362,61.841237172891994 458,61.00531768213179 554,61.00531335862024" stroke="#b34a24" stroke-width="3" fill="none"/><circle cx="74" cy="166.2417312295763" r="4" fill="#b34a24"/><text x="74" y="154.2417312295763" fill="#b34a24" text-anchor="middle">11.01</text><circle cx="170" cy="108.93439145313931" r="4" fill="#b34a24"/><text x="170" y="96.93439145313931" fill="#b34a24" text-anchor="middle">23.21</text><circle cx="266" cy="106.92670317066506" r="4" fill="#b34a24"/><text x="266" y="94.92670317066506" fill="#b34a24" text-anchor="middle">23.63</text><circle cx="362" cy="61.841237172891994" r="4" fill="#b34a24"/><text x="362" y="49.841237172891994" fill="#b34a24" text-anchor="middle">33.23</text><circle cx="458" cy="61.00531768213179" r="4" fill="#b34a24"/><text x="458" y="49.00531768213179" fill="#b34a24" text-anchor="middle">33.40</text><circle cx="554" cy="61.00531335862024" r="4" fill="#b34a24"/><text x="554" y="49.00531335862024" fill="#b34a24" text-anchor="middle">33.40</text><polyline points="74,213.3890876570095 170,195.3950312732943 266,193.34252034649933 362,172.32789972122558 458,165.82274597344798 554,165.8227460359965" stroke="#00766c" stroke-width="3" fill="none"/><circle cx="74" cy="213.3890876570095" r="4" fill="#00766c"/><text x="74" y="201.3890876570095" fill="#00766c" text-anchor="middle">0.98</text><circle cx="170" cy="195.3950312732943" r="4" fill="#00766c"/><text x="170" y="183.3950312732943" fill="#00766c" text-anchor="middle">4.81</text><circle cx="266" cy="193.34252034649933" r="4" fill="#00766c"/><text x="266" y="181.34252034649933" fill="#00766c" text-anchor="middle">5.25</text><circle cx="362" cy="172.32789972122558" r="4" fill="#00766c"/><text x="362" y="160.32789972122558" fill="#00766c" text-anchor="middle">9.72</text><circle cx="458" cy="165.82274597344798" r="4" fill="#00766c"/><text x="458" y="153.82274597344798" fill="#00766c" text-anchor="middle">11.10</text><circle cx="554" cy="165.8227460359965" r="4" fill="#00766c"/><text x="554" y="153.8227460359965" fill="#00766c" text-anchor="middle">11.10</text></svg></div>
+<div><div class="eyebrow">02 &nbsp; Matched pair at +15 mm</div><h2>Where did the cup move?</h2>
+<p>With a wrist check, the cup was 0.98 mm from its starting point when the fingers closed. That distance grew to 11.10 mm by release. The head-only run ended 33.40 mm away.</p>
+<p>Each point marks the end of a phase. One pair per condition limits how far the result can generalize.</p>
+<a href="evidence/checked_metrics.json">Inspect phase measurements</a></div></section>
+<section><div class="eyebrow">03 &nbsp; Wrist camera</div><h2>Two handles, two contact points</h2>
+<p>The green outline marks the selected surface. The yellow cross shows the projected target. The two actions start independently. The faucet test measures lever rotation only.</p>
+<div class="photo"><figure><a href="media/vc_fr1_wrist.png"><img src="media/vc_fr1_wrist.png" alt="Door handle from the wrist camera"></a><figcaption>Door · The cropped handle keeps its height from the <a href="media/vc_fr1_head.png">head view</a>.</figcaption></figure>
+<figure><a href="media/vc_fa1_wrist.png"><img src="media/vc_fa1_wrist.png" alt="Faucet lever from the wrist camera"></a><figcaption>Faucet · The wrist updates all three coordinates from the <a href="media/vc_fa1_head.png">initial estimate</a>.</figcaption></figure></div></section>
+<section id="results"><div class="eyebrow">04 &nbsp; Trial records</div><div class="split"><h2>18 actions completed, 3 exceeded the speed limit</h2><a href="results.csv" download>Download CSV</a></div>
+<p>Run IDs open the result files. The outcome column shows final cup displacement or the minimum open and maximum absolute closed angles. The shifted door had a separate 3D localization residual of 1.301 mm, above the 1 mm tolerance.</p>
+<div class="filters" aria-label="Filter records"><button data-show="all" aria-pressed="true">All 18</button><button data-show="cup" aria-pressed="false">Cup · 8</button><button data-show="fridge" aria-pressed="false">Door · 4</button><button data-show="faucet" aria-pressed="false">Faucet · 6</button><button data-show="over" aria-pressed="false">Speed exceptions · 3</button></div>
+<div class="scroll"><table><thead><tr><th>Run ID</th><th>Task</th><th>Condition</th><th>XY or open / closed</th><th>Peak speed (rad/s)</th><th>Record</th></tr></thead><tbody><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/head4/4-head-0/result.json">4-head-0</a></td>
+    <td>Cup</td><td>Style 4 · head · 0 mm</td><td>10.49 mm XY</td>
+    <td class="ok">0.19045 · Within limit</td>
+    <td><a href="evidence/runs/head4/4-head-0/config.json">Config</a> &nbsp; <a href="evidence/runs/head4/4-head-0/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/regular4/4-dual-0/result.json">4-dual-0</a></td>
+    <td>Cup</td><td>Style 4 · head + wrist · 0 mm</td><td>10.63 mm XY</td>
+    <td class="ok">0.19952 · Within limit</td>
+    <td><a href="evidence/runs/regular4/4-dual-0/config.json">Config</a> &nbsp; <a href="evidence/runs/regular4/4-dual-0/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/head9/9-head-0/result.json">9-head-0</a></td>
+    <td>Cup</td><td>Style 9 · head · 0 mm</td><td>11.24 mm XY</td>
+    <td class="ok">0.16028 · Within limit</td>
+    <td><a href="evidence/runs/head9/9-head-0/config.json">Config</a> &nbsp; <a href="evidence/runs/head9/9-head-0/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/pilot01/9-dual-0/result.json">9-dual-0</a></td>
+    <td>Cup</td><td>Style 9 · head + wrist · 0 mm</td><td>11.01 mm XY</td>
+    <td class="ok">0.16028 · Within limit</td>
+    <td><a href="evidence/runs/pilot01/9-dual-0/config.json">Config</a> &nbsp; <a href="evidence/runs/pilot01/9-dual-0/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/bias15/9-head-15/result.json">9-head-15</a></td>
+    <td>Cup</td><td>Style 9 · head · +15 mm</td><td>33.40 mm XY</td>
+    <td class="ok">0.16580 · Within limit</td>
+    <td><a href="evidence/runs/bias15/9-head-15/config.json">Config</a> &nbsp; <a href="evidence/runs/bias15/9-head-15/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/bias15/9-dual-15/result.json">9-dual-15</a></td>
+    <td>Cup</td><td>Style 9 · head + wrist · +15 mm</td><td>11.10 mm XY</td>
+    <td class="ok">0.16580 · Within limit</td>
+    <td><a href="evidence/runs/bias15/9-dual-15/config.json">Config</a> &nbsp; <a href="evidence/runs/bias15/9-dual-15/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="over"><td><a href="evidence/runs/bias_head/9-head-30/result.json">9-head-30</a></td>
+    <td>Cup</td><td>Style 9 · head · +30 mm</td><td>73.31 mm XY</td>
+    <td class="over">0.21520 · Over limit</td>
+    <td><a href="evidence/runs/bias_head/9-head-30/config.json">Config</a> &nbsp; <a href="evidence/runs/bias_head/9-head-30/trace.json">Trace</a></td></tr><tr data-kind="cup" data-state="ok"><td><a href="evidence/runs/bias_dual/9-dual-30/result.json">9-dual-30</a></td>
+    <td>Cup</td><td>Style 9 · head + wrist · +30 mm</td><td>11.16 mm XY</td>
+    <td class="ok">0.17174 · Within limit</td>
+    <td><a href="evidence/runs/bias_dual/9-dual-30/config.json">Config</a> &nbsp; <a href="evidence/runs/bias_dual/9-dual-30/trace.json">Trace</a></td></tr><tr data-kind="fridge" data-state="ok"><td><a href="evidence/commands/vc_fr1/result.json">vc_fr1</a></td>
+    <td>Fridge</td><td>Cycle</td><td>0.7600 / 0.0002 rad</td>
+    <td class="ok">0.17023 · Within limit</td>
+    <td><a href="evidence/commands/vc_fr1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_fr1/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="ok"><td><a href="evidence/commands/vc_fa1/result.json">vc_fa1</a></td>
+    <td>Faucet</td><td>Cycle</td><td>0.5144 / 0.0086 rad</td>
+    <td class="ok">0.16575 · Within limit</td>
+    <td><a href="evidence/commands/vc_fa1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_fa1/trace.json">Trace</a></td></tr><tr data-kind="fridge" data-state="ok"><td><a href="evidence/commands/vc_fropen1/result.json">vc_fropen1</a></td>
+    <td>Fridge</td><td>Open</td><td>0.7600 / — rad</td>
+    <td class="ok">0.16920 · Within limit</td>
+    <td><a href="evidence/commands/vc_fropen1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_fropen1/trace.json">Trace</a></td></tr><tr data-kind="fridge" data-state="ok"><td><a href="evidence/commands/vc_frclose1/result.json">vc_frclose1</a></td>
+    <td>Fridge</td><td>Close</td><td>— / 0.0003 rad</td>
+    <td class="ok">0.17047 · Within limit</td>
+    <td><a href="evidence/commands/vc_frclose1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_frclose1/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="over"><td><a href="evidence/commands/vc_faopen1/result.json">vc_faopen1</a></td>
+    <td>Faucet</td><td>Open</td><td>0.5127 / — rad</td>
+    <td class="over">0.20154 · Over limit</td>
+    <td><a href="evidence/commands/vc_faopen1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_faopen1/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="over"><td><a href="evidence/commands/vc_faclose1/result.json">vc_faclose1</a></td>
+    <td>Faucet</td><td>Close</td><td>— / 0.0048 rad</td>
+    <td class="over">0.20082 · Over limit</td>
+    <td><a href="evidence/commands/vc_faclose1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_faclose1/trace.json">Trace</a></td></tr><tr data-kind="fridge" data-state="ok"><td><a href="evidence/commands/vc_frshift1/result.json">vc_frshift1</a></td>
+    <td>Fridge</td><td>Cycle · +8 mm shift</td><td>0.7600 / 0.0002 rad</td>
+    <td class="ok">0.16958 · Within limit</td>
+    <td><a href="evidence/commands/vc_frshift1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_frshift1/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="ok"><td><a href="evidence/commands/vc_fashift1/result.json">vc_fashift1</a></td>
+    <td>Faucet</td><td>Cycle · -8 mm shift</td><td>0.5148 / 0.0085 rad</td>
+    <td class="ok">0.16974 · Within limit</td>
+    <td><a href="evidence/commands/vc_fashift1/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_fashift1/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="ok"><td><a href="evidence/commands/vc_faopen2/result.json">vc_faopen2</a></td>
+    <td>Faucet</td><td>Open · slower retest</td><td>0.5122 / — rad</td>
+    <td class="ok">0.16575 · Within limit</td>
+    <td><a href="evidence/commands/vc_faopen2/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_faopen2/trace.json">Trace</a></td></tr><tr data-kind="faucet" data-state="ok"><td><a href="evidence/commands/vc_faclose2/result.json">vc_faclose2</a></td>
+    <td>Faucet</td><td>Close · slower retest</td><td>— / 0.0047 rad</td>
+    <td class="ok">0.16995 · Within limit</td>
+    <td><a href="evidence/commands/vc_faclose2/config.json">Config</a> &nbsp; <a href="evidence/commands/vc_faclose2/trace.json">Trace</a></td></tr></tbody></table></div></section>
+<section id="review"><div class="eyebrow">05 &nbsp; Independent review</div><h2>Verify the measurements offline</h2><div class="study"><p>Run these commands in the extracted folder with Python 3.10 or later. The first checks the saved measurements. The second tests the command grammar. Neither needs a GPU. See the <a href="REPRODUCE.md">reproduction notes</a> for optional RGB-D checks and simulation dependencies.</p>
+<pre>python -B verify.py
+python -B src/vlai_l1/test_intent.py -v</pre></div></section></main>
+<footer><span>Group 3 &nbsp; / &nbsp; Simulation records from 13 December 2026</span><nav><a href="README.md">Overview</a><a href="SOURCES.md">Source versions</a><a href="evidence/sources.json">Code by trial</a><a href="SHA256SUMS">Checksums</a></nav></footer>
+<script>
+const clips=[
+['L1_Cup','cup_poster','runs/pilot01/9-dual-0/result.json','Cup result','experiment'],
+['L1_Fixtures','fixtures_poster','commands/command_audit.json','Fixture results','vc_archive/command_v1'],
+['Demo_Cup_Comparison','comparison','audit_all.json','Paired results','experiment']];
+const get=id=>document.getElementById(id),video=get('player');
+document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{
+ const [name,poster,result,label,file]=clips[b.dataset.i];
+ document.querySelectorAll('[data-i]').forEach(t=>t.setAttribute('aria-pressed',t===b));
+ video.pause();video.poster='media/'+poster+'.jpg';video.src='media/'+name+'.mp4';video.setAttribute('aria-label',b.querySelector('strong').textContent);
+ get('direct').href=video.src;get('outcome').href='evidence/'+result;get('outcome').textContent=label;get('method').href='src/vlai_l1/'+file+'.py';
+ video.play().catch(()=>{});
+});
+document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('[data-show]').forEach(t=>t.setAttribute('aria-pressed',t===b));
+ const f=b.dataset.show; document.querySelectorAll('tbody tr').forEach(r=>r.hidden=!(f==='all'||r.dataset.kind===f||r.dataset.state===f));
+});
+</script></body></html>

@@ -1,0 +1,15 @@
+{
+  "physics_steps": 31650,
+  "hold_steps": 1000,
+  "min_height_m": 0.10102925593372625,
+  "bilateral_over_threshold_steps": 1000,
+  "max_abs_qpos_diff": 0.0,
+  "controls_only": true,
+  "max_abs_robot_qpos_diff": 0.0,
+  "max_cup_error_m": 0.0,
+  "first_drift_gt_1e10_inv": null,
+  "cache_used": true,
+  "restored": true,
+  "success": true,
+  "expected_success": true
+}

@@ -1,0 +1,91 @@
+{
+  "robot": "VLAI L1 XArm V10",
+  "vlai_rev": "658f183eb41a2492984c59e35fa67ccc63bd91f7",
+  "urdf_sha256": "f236b80f0facf45095d1cc2f0ae543e5983ace4d225411c64ef81ae8e821f0da",
+  "lift_m": 0.4,
+  "mode": "head",
+  "style": 9,
+  "layout": 6,
+  "scene_seed": 42,
+  "head_x_bias_mm": 15.0,
+  "scene": "u_kitchen/cpu_snapshot",
+  "mujoco": "3.2.6",
+  "input_scene_sha256": "eb886e938ec2551505ba0788a149865bd85cf071f72b2849ae138962721c0696",
+  "source": {
+    "experiment.py": "d2b2d84defc533ec5fa895884cceb87e58a5f5855ddabdfa8b053293c15272ac",
+    "rig.py": "240c00c39baf79fb5c00fad270f44eb08ce9a4385422d13b6c1e46e1c33df67e",
+    "vision.py": "4ef2c160f3f26946e45725becd19bde5e2d016f2e1abd12c722725ff6083bf09",
+    "convert.py": "9c989fa37ef7a187567fda97efac10b8aacefd7ab0421ed2f4f43fbe63ef71ee",
+    "layout.py": "6299eb56afdf913dda488abd3258d1da7ff094a2c88cc7cffaac86f3d62c4590"
+  },
+  "max_qvel": [
+    6.557953297811163e-08,
+    1.6721841016664848e-07,
+    3.265408392865498e-07,
+    3.230726941024892e-08,
+    3.033730852083256e-07,
+    2.4965154548045353e-06,
+    6.198944404478877e-08,
+    2.220665082311595e-06,
+    4.782909965884431e-06,
+    0.11048829800690979,
+    0.16580361527944668,
+    0.08051985400484858,
+    0.1322540830017752,
+    0.11980824372847444,
+    0.06719577386541785,
+    0.11964413763800358,
+    0.06469033089423754,
+    0.0648187487126515
+  ],
+  "ik_residual": {
+    "approach": 6.407485557510338e-08,
+    "inspect": 1.431820312825291e-12,
+    "align": 1.431820312825291e-12,
+    "descend": 1.436660621227985e-06,
+    "close": 1.8723811218330104e-10,
+    "lift": 9.58174934540151e-07,
+    "hold": 4.246383531488197e-11,
+    "lower": 1.387443278647755e-06,
+    "release": 1.793265693809978e-10,
+    "retreat": 9.852599303468058e-07
+  },
+  "other_robot_contacts": [],
+  "controller": "camera rim, waypoint IK and torque PD, frictional pinch",
+  "support": [
+    "island_island_group_top_right_0"
+  ],
+  "head_target_m": [
+    2.7536682080699055,
+    -2.079349459462593,
+    0.995096106504274
+  ],
+  "target_grasp_world_m": [
+    2.7536682080699055,
+    -2.079349459462593,
+    0.995096106504274
+  ],
+  "correction_mm": 0.0,
+  "blank_rejected": true,
+  "cup_start": [
+    2.6974427452990826,
+    -2.0800958374286136,
+    0.9624710462226445
+  ],
+  "hold_frames": 20,
+  "sampled_hz": 20.0,
+  "min_hold_lift_m": 0.09499460316338082,
+  "min_hold_finger_normal_N": [
+    1.5357794477013218,
+    1.7527039583476776
+  ],
+  "checks": {
+    "held_over_4cm": true,
+    "bilateral_contact_each_hold_frame": true,
+    "base_stationary": true,
+    "final_on_counter": true,
+    "full_hold": true,
+    "island_support": true
+  },
+  "success": true
+}

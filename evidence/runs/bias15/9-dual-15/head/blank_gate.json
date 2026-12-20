@@ -1,0 +1,14 @@
+{
+  "camera": "fyp_femto_bolt_rgb",
+  "snapshot_qpos_sha256": "6584cce691a22144c774c52b209f87f0784a576d7e806e8378110be8f1f34374",
+  "scene_xml_sha256": "c4ce50f4fd8e48912412da7d446e7fcae260c64e34cdc252ace9c38e625ad835",
+  "depth_sha256": "22f47570d4c75c058205e5a2d2a0b0de1ab5a130578467f11a8d499d797ad61a",
+  "rgb_sha256": "29005f97c6bfd533e890cd421347a701acd54b7ae87a19e879fd3d29bba9b8a1",
+  "time": 0.0,
+  "allowed": false,
+  "blank": true,
+  "prompt": "cup.",
+  "score": 0.28914815187454224,
+  "threshold": 0.5,
+  "reason": "low detection confidence"
+}

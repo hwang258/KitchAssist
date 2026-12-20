@@ -1,0 +1,23 @@
+{
+  "head_xyz": [
+    3.2002731657725314,
+    -2.4279561963460865,
+    1.1139193194644237
+  ],
+  "wrist_xyz": [
+    3.200210170582529,
+    -2.4279655112573577,
+    1.1139585179692695
+  ],
+  "correction_mm": 0.07477756560324997,
+  "wrist_time": 1.749999999999918,
+  "algorithm": "RGB gate + registered metric point cloud + relative CAD offsets",
+  "basis": "head -> approach; wrist -> final pinch and arc",
+  "known_initial_angle": 0.0,
+  "height_source": "wrist",
+  "planned_anchor": [
+    3.200210170582529,
+    -2.533057411257358,
+    1.0093068679692694
+  ]
+}

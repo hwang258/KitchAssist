@@ -1,0 +1,48 @@
+{
+  "camera": "fyp_d405_wrist",
+  "depth_camera": "fyp_d405_wrist",
+  "width": 1280,
+  "height": 720,
+  "fx": 649.4571918977125,
+  "fy": 649.4571918977125,
+  "cx": 639.5,
+  "cy": 359.5,
+  "depth_shape": [
+    720,
+    1280
+  ],
+  "depth_focal_px": 649.4571918977125,
+  "depth_range_m": [
+    0.07,
+    0.5
+  ],
+  "time": 1.7999999999999126,
+  "depth_convention": "axial m, ideal pinhole, co-located at RGB origin, registered nearest, NaN invalid",
+  "world_cam_pos": [
+    5.376182813644693,
+    -3.098273677633877,
+    1.1192067714990896
+  ],
+  "world_cam_rot": [
+    [
+      -0.0027303381490891843,
+      -0.9155239847572413,
+      -0.4022541219028263
+    ],
+    [
+      0.9999843897437707,
+      -0.004460668904418763,
+      0.003364922243288021
+    ],
+    [
+      -0.004874989473819563,
+      -0.4022386552373446,
+      0.9155218723277354
+    ]
+  ],
+  "pose_convention": "OpenGL X right, Y up, view -Z",
+  "rgb_sha256": "ff7520763e9a0a6b051a9c320af1dc1a17212d0c2e73e33c96ff50cd8d8cea1a",
+  "depth_sha256": "704fed4bcaadff90989d9b4f84e4ea5d5ce08d2e677d1d237ac64a90a28b30ab",
+  "scene_xml_sha256": "cf35eaee9a3ffe9801c0c542f2e389d158c8c1174e65c482b4141b50b0687e44",
+  "snapshot_qpos_sha256": "1ced86eb54d07d2e5acc3d53b4e83ca39f444965c66725b05eaaae7066453b92"
+}

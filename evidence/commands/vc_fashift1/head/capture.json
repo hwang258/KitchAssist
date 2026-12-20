@@ -1,0 +1,48 @@
+{
+  "camera": "fyp_femto_bolt_rgb",
+  "depth_camera": "fyp_femto_bolt_nfov",
+  "width": 1280,
+  "height": 720,
+  "fx": 754.7556956717428,
+  "fy": 754.7556956717428,
+  "cx": 639.5,
+  "cy": 359.5,
+  "depth_shape": [
+    576,
+    640
+  ],
+  "depth_focal_px": 452.0694462098372,
+  "depth_range_m": [
+    0.5,
+    3.86
+  ],
+  "time": 0.0,
+  "depth_convention": "axial m, ideal pinhole, co-located at RGB origin, registered nearest, NaN invalid",
+  "world_cam_pos": [
+    3.1860000000000035,
+    -1.7559999999999985,
+    1.412259999999999
+  ],
+  "world_cam_rot": [
+    [
+      -0.9997843418991994,
+      0.008260228281496224,
+      -0.019053564546298668
+    ],
+    [
+      -0.020767033807994814,
+      -0.39767099012344725,
+      0.9172930360146927
+    ],
+    [
+      4.961309141293668e-16,
+      0.9174909003597651,
+      0.39775676959295775
+    ]
+  ],
+  "pose_convention": "OpenGL X right, Y up, view -Z",
+  "rgb_sha256": "f8f6d26c9e205233fcdecb20adad54d02ce37cb229881347fc1657d66285c5fd",
+  "depth_sha256": "c6b981e4e33b75cdfa86ac8f58fa1d292ffabf02f58cfc22ef72d4e6dfe632d6",
+  "scene_xml_sha256": "f7f9df33dacb38e04c6827ebf9490c4482123f4791f983dbd84e6f7e258e5fcc",
+  "snapshot_qpos_sha256": "1047d2ac1a324cb6af6096810125f5298ab44c6673391dcb4a4aca381fc6b7d2"
+}

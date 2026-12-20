@@ -1,0 +1,30 @@
+{
+  "camera": "fyp_d405_wrist",
+  "snapshot_qpos_sha256": "f9e81c6dcf791f84c0b287c3e8aa525d2133de39393f093586d3daf2b65f9062",
+  "scene_xml_sha256": "aa46170293f34ebae2a23924edd6d935b26cf6af05debcd3bd7ad2d8520ca950",
+  "depth_sha256": "c756edc026f900fbecc3b43c9dec5d253d774e3f83316c500db21f61aa1c80fd",
+  "rgb_sha256": "191cf1791aac8125bc7cb077484bd020a36f4557552d8afc709ecefa51cd0c4d",
+  "time": 10.399999999999675,
+  "allowed": true,
+  "blank": false,
+  "prior_rgb_sha256": "39ef944aea2c2dfdef9e4d446d6fe3a88204b54beba3bc7726e8e0f3512bf07b",
+  "prompt": "projected head estimate as SAM box",
+  "bbox": [
+    334.31341876785825,
+    420.38212805671947,
+    661.8054916298908,
+    719
+  ],
+  "sam_score": 0.9996816515922546,
+  "mask_points": 67798,
+  "xyz": [
+    2.59581268533759,
+    -2.0806293568962406,
+    1.005038760194884
+  ],
+  "rim_radius": 0.04053708370448636,
+  "rim_inliers": 6543,
+  "rim_points": 6543,
+  "depth_median_m": 0.2413753718137741,
+  "shift_mm": 1.2335182111562784
+}
